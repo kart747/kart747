@@ -27,17 +27,17 @@ Happy to walk through any of these in an interview.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [still](https://github.com/kart747/still) | Local-first screen-time tracker for Linux (niri) and Android, with end-to-end encrypted phone sync | Python, Android, Cloudflare Workers, Ollama |
-| [Raven](https://github.com/kart747/Raven) ([live](https://ravenosint.duckdns.org)) | OSINT dashboard joining 20,384 electoral bonds, 87,000 NGO foreign-funding returns, candidate affidavits and parliament records into one source-linked view; live feed of 56 news sources in 9 Indian languages | FastAPI, React, PostgreSQL, Docker |
-| [DryDay](https://github.com/kart747/dryday) | Flood water hides open drains. People report them on dry days; in the rain, riders get a voice warning before reaching one | Python, JavaScript, Leaflet |
-| [Driver Monitoring System](https://github.com/kart747/autoliv-dms) | Driver monitoring system: vision drowsiness baseline (EAR, MAR, PERCLOS) feeding an STM32 safety ECU | Python, MediaPipe, Raspberry Pi 5, STM32, ESP32 |
-| [Entity Resolution at Scale](https://github.com/kart747/AmazonML) | Business entity resolution across three noisy sources at 10M+ record scale; F0.5 0.978 on the Amazon ML Challenge 2026 leaderboard | Python, LightGBM, Polars, scikit-learn |
-| [ConsumerShield](https://github.com/kart747/ConsumerShield-Extension) | Chrome extension that detects dark patterns and trackers and maps them to Indian consumer law, with a LoRA-tuned RoBERTa classifier and Qwen2.5-VL screenshot analysis (team project) | JavaScript, FastAPI, PyTorch, PEFT, PostgreSQL |
-| [DDPM vs Flow Matching](https://github.com/kart747/ddpm-vs-flow-matching-bloodmnist) | Same U-Net, same budget: diffusion vs flow matching for blood-cell image generation and inpainting, compared on quality per sampling step | PyTorch |
-| [GNSS-Free Navigation](https://github.com/kart747/gnss-free-dead-reckoning) | AI/ML dead-reckoning navigation for GNSS-denied and spoofed environments (Smart India Hackathon 2026) | PyTorch, sensor fusion |
-| [Mynah](https://github.com/kart747/mynah) | Offline Android reading companion: EPUB/PDF import, read-aloud with synced highlighting, on-device word meanings | Flutter, Dart, on-device LLM |
-| [YojanaPath](https://github.com/kart747/yojanapath) | Bilingual government-scheme eligibility navigator for rural India (USAII Global AI Hackathon 2026) | React, FastAPI, LLMs |
-| [TruthLens](https://github.com/kart747/TruthLens) | Real-time deepfake image detector on a fine-tuned ResNet18, 98% validation accuracy | PyTorch |
+| [still](https://github.com/kart747/still) | Private screen-time tracker for Linux and Android | Python, Android, Cloudflare Workers, Ollama |
+| [Raven](https://github.com/kart747/Raven) ([live](https://ravenosint.duckdns.org)) | Indian political money trail from public records | FastAPI, React, PostgreSQL, Docker |
+| [DryDay](https://github.com/kart747/dryday) | Voice warnings for open drains hidden by floods | Python, JavaScript, Leaflet |
+| [Driver Monitoring System](https://github.com/kart747/autoliv-dms) | Drowsiness detection wired to a safety ECU | Python, MediaPipe, Raspberry Pi 5, STM32, ESP32 |
+| [Entity Resolution at Scale](https://github.com/kart747/AmazonML) | Matching 10M+ business records, F0.5 0.978 | Python, LightGBM, Polars, scikit-learn |
+| [ConsumerShield](https://github.com/kart747/ConsumerShield-Extension) | Dark-pattern and tracker detector (team) | JavaScript, FastAPI, PyTorch, PEFT, PostgreSQL |
+| [DDPM vs Flow Matching](https://github.com/kart747/ddpm-vs-flow-matching-bloodmnist) | Two ways of generating blood-cell images, compared | PyTorch |
+| [GNSS-Free Navigation](https://github.com/kart747/gnss-free-dead-reckoning) | Navigation when GPS is jammed or spoofed | PyTorch, sensor fusion |
+| [Mynah](https://github.com/kart747/mynah) | Offline Android read-aloud app | Flutter, Dart, on-device LLM |
+| [YojanaPath](https://github.com/kart747/yojanapath) | Government-scheme eligibility finder | React, FastAPI, LLMs |
+| [TruthLens](https://github.com/kart747/TruthLens) | Deepfake image detector, 98% val. accuracy | PyTorch |
 
 ## Skills
 
