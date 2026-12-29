@@ -31,14 +31,14 @@ Happy to walk through any of these in an interview.
 | [Raven](https://github.com/kart747/Raven) ([live](https://ravenosint.duckdns.org)) | Indian political money trail from public records | FastAPI, React, PostgreSQL, Docker |
 | [DryDay](https://github.com/kart747/dryday) | Voice warnings for open drains hidden by floods | Python, JavaScript, Leaflet |
 | [Driver Monitoring System](https://github.com/kart747/autoliv-dms) | Drowsiness detection wired to a safety ECU | Python, MediaPipe, Raspberry Pi 5, STM32, ESP32 |
-| [Entity Resolution at Scale](https://github.com/kart747/AmazonML) | Matching 10M+ business records, F0.5 0.978 | Python, LightGBM, Polars, scikit-learn |
+| [ConsumerShield](https://github.com/kart747/ConsumerShield-Extension) | Dark-pattern and tracker detector (team) | JavaScript, FastAPI, PyTorch, PEFT, PostgreSQL |
 
 <details>
 <summary>More projects (6)</summary>
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [ConsumerShield](https://github.com/kart747/ConsumerShield-Extension) | Dark-pattern and tracker detector (team) | JavaScript, FastAPI, PyTorch, PEFT, PostgreSQL |
+| [Entity Resolution at Scale](https://github.com/kart747/AmazonML) | Matching 10M+ business records, F0.5 0.978 | Python, LightGBM, Polars, scikit-learn |
 | [DDPM vs Flow Matching](https://github.com/kart747/ddpm-vs-flow-matching-bloodmnist) | Two ways of generating blood-cell images, compared | PyTorch |
 | [GNSS-Free Navigation](https://github.com/kart747/gnss-free-dead-reckoning) | Navigation when GPS is jammed or spoofed | PyTorch, sensor fusion |
 | [Mynah](https://github.com/kart747/mynah) | Offline Android read-aloud app | Flutter, Dart, on-device LLM |
