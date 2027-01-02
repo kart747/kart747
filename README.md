@@ -2,8 +2,6 @@
 
 **ML engineer in the making: GenAI and computer vision, deployed end to end.**
 
-[LinkedIn](https://www.linkedin.com/in/karthik-g-k-512807319) · [X](https://x.com/crazysapien69)
-
 I take models off the notebook and onto real hardware or into products people use, and build the FastAPI and PostgreSQL backends behind them.
 
 - Building a computer-vision startup (in stealth)
